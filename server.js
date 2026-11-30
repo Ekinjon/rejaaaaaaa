@@ -1,0 +1,61 @@
+console.log("Starting Web Server");
+const express = require("express");
+const app = express();
+const http = require("http");
+
+
+//We have four steps to create web server
+
+
+// first step-expressga kirib kelayotgan malutlarga bog'liq bolgan codelar 
+
+app.use(express.static("public"));              
+app.use(express.json());    //app.use-Express ilovasiga middleware funksiyalarini ulash uchun ishlatiladi.            
+app.use(express.urlencoded ({extended: true}));  
+
+//1.har qanday brauzerda kirib kelayotgan zaproslarchun ochiq degan manoni anglatadi 
+//2.client va server orasidagi data jason format kurinishida- shu code kirib kelayptgan datani objectga ozgartirib beradi.
+//3.помогает серверу получать и читать данные, отправленные пользователем через HTML-форму
+
+//secod step: Session
+
+//third step: We choose BSSR
+
+// app.set-Express ilovasining sozlamalarini o‘rnatish yoki o‘zgartirish uchun ishlatiladi.
+
+app.set("views","folderViews"); 
+app.set("view engine", "ejs"); 
+
+//1.указывает Express, в какой папке находятся HTML-шаблоны (EJS-файлы).
+//2.указывает Express, какой шаблонизатор использовать для отображения страниц.
+// "view engine" — настройка, отвечающая за шаблонизатор 
+//"ejs" — название шаблонизатора.
+
+//4
+app.get("/", function(req, res) {
+    res.send("Welcome to our restaurant");
+});
+
+app.get("/menu", function(req, res) {
+    res.send("Our Menu");
+});
+//app.get()
+// Назначение: создаёт маршрут (Route) для обработки GET-запросов.
+
+// Основные части:
+// - app.get() — создаёт маршрут.
+// - "/" — адрес маршрута (его можно выбрать самостоятельно).
+// - req (Request) — запрос пользователя.
+// - res (Response) — ответ сервера пользователю.
+// - res.send() — отправляет ответ пользователю.
+
+const server = http.createServer(app);
+let PORT = 3000
+server.listen(PORT, function () {
+    console.log(`The server is runnig successfuly on port: ${PORT}`)
+});
+
+// http.createServer(app)	Express ilovasi asosida HTTP server yaratadi.
+// PORT = 3000	Server ishlaydigan port raqamini belgilaydi.
+// server.listen()	Serverni ishga tushiradi va portni tinglaydi.
+// console.log()	agar port bish bolsa Terminalga xabar chiqaradi.
