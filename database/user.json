@@ -1,0 +1,20 @@
+{
+"name": "Ryan",
+"profession":"Software Engineer",
+"age": 28,
+"residence":"Latvia",
+"adress": "Latvia, Riga",
+"Languages": ["Uzbek", "Korean", "English"],
+"skills": ["Html","Css", "Js", "NodeJS", "Python"],
+"extra_skills": ["Bootstrap, Materialize", "Styling, Sass", "Django, Flask", "GIT Knowledge"],
+"work_place": "IT Company",
+"service_desc": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat",
+"about_me":"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Et, volutpat feugiat placerat lobortis. Natoq",
+"city": "Denau",
+"titte":["Flower", "Seedlings", "Gardner","old", "new"],
+"flower_des": ["What is a Flower?","What is a Seedling?","Who is Gardner?"],
+"fLower_name": ["Tulip","Daffodi","Poppy", "SunfLower", "Bluebell", "Rose", "Snowdrop", "Cherry", "blassom"],
+"flower_price": ["15$","25$", "12s", "20s","35$", "30$", "22$", "19$", "9$"],
+"famous_words": ["World is Beautiful with Flowers"],
+"famous_name": ["Steve Jobs"]
+}
