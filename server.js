@@ -32,13 +32,13 @@ app.set("view engine", "ejs");
 //"ejs" — название шаблонизатора.
 
 //4
-app.get("/", function(req, res) {
-    res.send("Welcome to our restaurant");
-});
+// app.get("/", function(req, res) {
+//     res.send("Welcome to our restaurant");
+// });
 
-app.get("/menu", function(req, res) {
-    res.send("Our Menu");
-});
+// app.get("/menu", function(req, res) {
+//     res.send("Our Menu");
+// });
 //app.get()
 // Назначение: создаёт маршрут (Route) для обработки GET-запросов.
 
@@ -48,6 +48,18 @@ app.get("/menu", function(req, res) {
 // - req (Request) — запрос пользователя.
 // - res (Response) — ответ сервера пользователю.
 // - res.send() — отправляет ответ пользователю.
+
+app.post("/create-item", (req, res) => {
+    console.log(req.body);
+    res.json({test:"success"});
+})
+
+app.get("/", function (req, res) {
+    res.render("harid");
+});
+
+
+
 
 const server = http.createServer(app);
 let PORT = 3000

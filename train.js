@@ -1,1 +1,1 @@
-console.log("how are you mother fucker");
+console.log("how are you ");
