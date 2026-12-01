@@ -2,6 +2,18 @@ console.log("Starting Web Server");
 const express = require("express");
 const app = express();
 const http = require("http");
+const fs = require("fs");
+
+
+let user;
+fs.readFile("database/user.json", "utf8", (err, data) => {
+    if(err) {
+        console.log("ERROR:", err);
+    }else {
+        user = JSON.parse(data)
+    }
+});
+
 
 
 //We have four steps to create web server
@@ -49,16 +61,18 @@ app.set("view engine", "ejs");
 // - res (Response) — ответ сервера пользователю.
 // - res.send() — отправляет ответ пользователю.
 
-app.post("/create-item", (req, res) => {
-    console.log(req.body);
-    res.json({test:"success"});
+// app.post("/create-item", (req, res) => {
+//     console.log(req.body);
+//     res.json({test:"success"});
+// })
+
+// app.get("/", function (req, res) {
+//     res.render("harid");
+// });
+
+app.get('/author', (req, res) => {
+    res.render('author', {user: user});
 })
-
-app.get("/", function (req, res) {
-    res.render("harid");
-});
-
-
 
 
 const server = http.createServer(app);
