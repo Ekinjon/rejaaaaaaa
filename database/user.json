@@ -1,20 +1,166 @@
 {
-"name": "Ryan",
-"profession":"Software Engineer",
-"age": 28,
-"residence":"Latvia",
-"adress": "Latvia, Riga",
-"Languages": ["Uzbek", "Korean", "English"],
-"skills": ["Html","Css", "Js", "NodeJS", "Python"],
-"extra_skills": ["Bootstrap, Materialize", "Styling, Sass", "Django, Flask", "GIT Knowledge"],
-"work_place": "IT Company",
-"service_desc": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat",
-"about_me":"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Et, volutpat feugiat placerat lobortis. Natoq",
-"city": "Denau",
-"titte":["Flower", "Seedlings", "Gardner","old", "new"],
-"flower_des": ["What is a Flower?","What is a Seedling?","Who is Gardner?"],
-"fLower_name": ["Tulip","Daffodi","Poppy", "SunfLower", "Bluebell", "Rose", "Snowdrop", "Cherry", "blassom"],
-"flower_price": ["15$","25$", "12s", "20s","35$", "30$", "22$", "19$", "9$"],
-"famous_words": ["World is Beautiful with Flowers"],
-"famous_name": ["Steve Jobs"]
+  "name": "Marcos",
+  "role": "Heart",
+  "photo": "/images/photo.jpg",
+  "heroPhoto": "/images/hero.png",
+  "socials": [
+    {
+      "icon": "facebook",
+      "url": "#"
+    },
+    {
+      "icon": "instagram",
+      "url": "#"
+    },
+    {
+      "icon": "twitter",
+      "url": "#"
+    },
+    {
+      "icon": "linkedin",
+      "url": "#"
+    },
+    {
+      "icon": "youtube",
+      "url": "#"
+    },
+    {
+      "icon": "dribbble",
+      "url": "#"
+    }
+  ],
+  "info": [
+    {
+      "label": "Age",
+      "value": "24"
+    },
+    {
+      "label": "Residence",
+      "value": "BD"
+    },
+    {
+      "label": "Freelance",
+      "value": "Available",
+      "green": true
+    },
+    {
+      "label": "Address",
+      "value": "Dhaka, Bangladesh"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Bangla",
+      "percent": 100
+    },
+    {
+      "name": "English",
+      "percent": 80
+    },
+    {
+      "name": "Spanish",
+      "percent": 60
+    }
+  ],
+  "skills": [
+    {
+      "name": "Html",
+      "percent": 90
+    },
+    {
+      "name": "CSS",
+      "percent": 85
+    },
+    {
+      "name": "Js",
+      "percent": 80
+    },
+    {
+      "name": "PHP",
+      "percent": 75
+    },
+    {
+      "name": "WordPress",
+      "percent": 85
+    }
+  ],
+  "extraSkills": [
+    "Bootstrap, Materialize",
+    "Stylus, Sass, Less",
+    "Gulp, Webpack, Grunt",
+    "GIT Knowledge"
+  ],
+  "hero": {
+    "title": "Doctor neurologists in OHSU Hospital",
+    "text": "Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit. Et, Volutpat Feugiat Placerat Lobortis. Natoque Rutrum Semper Sed Suspendisse Nunc Lectus.",
+    "button": "HIRE ME"
+  },
+  "services": {
+    "title": "My Services",
+    "text": "Amet Minim Mollit Non Deserunt Ullamco Est Sit Aliqua Dolor Do Amet Sint. Velit Officia Consequat Duis Enim Velit Mollit. Lorem Ipsum",
+    "items": [
+      {
+        "icon": "code-monitor",
+        "title": "Web Development",
+        "text": "Blog, E-Commerce"
+      },
+      {
+        "icon": "pen-tool",
+        "title": "UI/UX Design",
+        "text": "Mobile App, Website Design"
+      },
+      {
+        "icon": "mic",
+        "title": "Sound Design",
+        "text": "Voice Over, Beat Making"
+      },
+      {
+        "icon": "gamepad",
+        "title": "Game Design",
+        "text": "Character Design, Props & Objects"
+      },
+      {
+        "icon": "camera",
+        "title": "Photography",
+        "text": "Portrait, Product Photography"
+      }
+    ],
+    "ad": {
+      "title": "Advertising",
+      "text": "Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit. Vitae Nulla Diam In Ac Dictum A Urna Viverra Morbi.",
+      "link": "ORDER NOW"
+    }
+  },
+  "nav": [
+    {
+      "icon": "home",
+      "title": "Home",
+      "url": "#"
+    },
+    {
+      "icon": "resume",
+      "title": "Resume",
+      "url": "#"
+    },
+    {
+      "icon": "education",
+      "title": "Education",
+      "url": "#"
+    },
+    {
+      "icon": "briefcase",
+      "title": "Portfolio",
+      "url": "#"
+    },
+    {
+      "icon": "blog",
+      "title": "Blog",
+      "url": "#"
+    },
+    {
+      "icon": "message",
+      "title": "Contact",
+      "url": "#"
+    }
+  ]
 }

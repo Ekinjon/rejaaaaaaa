@@ -1,1 +1,119 @@
-<div>Hello world</div>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REJA</title>
+    <link rel="stylesheet" href="/main.css" />
+  </head>
+
+  <body>
+    <div class="frame">
+      <div class="main_frame">
+
+        <!-- ЛЕВАЯ КОЛОНКА -->
+        <aside class="left_frame">
+
+          <div class="left_1">
+            <img class="avatar" src="<%= user.photo %>" alt="<%= user.name %>" />
+            <h3 class="name"><%= user.name %></h3>
+            <p class="role"><%= user.role %></p>
+            <div class="socials">
+              <% user.socials.forEach(function(s){ %>
+                <a href="<%= s.url %>"><svg class="icon"><use href="/images/icons.svg#<%= s.icon %>"></use></svg></a>
+              <% }) %>
+            </div>
+          </div>
+
+          <div class="left_2">
+            <% user.info.forEach(function(i){ %>
+              <div class="info_row">
+                <span class="tag"><%= i.label %>:</span>
+                <span class="value <%= i.green ? 'green' : '' %>"><%= i.value %></span>
+              </div>
+            <% }) %>
+          </div>
+
+          <div class="left_3">
+            <h4>Languages</h4>
+            <% user.languages.forEach(function(l){ %>
+              <div class="bar_item">
+                <div class="bar_top"><span><%= l.name %></span><span><%= l.percent %>%</span></div>
+             <div class="bar"><div style="width: <%= l.percent %>%"></div></div>
+              </div>
+            <% }) %>
+
+            <h4>Skills</h4>
+            <% user.skills.forEach(function(s){ %>
+              <div class="bar_item">
+                <div class="bar_top"><span><%= s.name %></span><span><%= s.percent %>%</span></div>
+            <div class="bar"><div style="width: <%= s.percent %>%"></div></div>
+            <% }) %>
+
+            <h4>Extra Skills</h4>
+            <ul class="extra">
+              <% user.extraSkills.forEach(function(e){ %>
+                <li><svg class="icon"><use href="/images/icons.svg#layers"></use></svg><%= e %></li>
+              <% }) %>
+            </ul>
+          </div>
+
+        </aside>
+
+        <!-- СРЕДНЯЯ КОЛОНКА -->
+        <main class="midd_frame">
+
+          <section class="hero">
+            <span class="shape circle c_orange pos1"></span>
+            <span class="shape circle c_green pos2"></span>
+            <span class="shape diamond d_orange pos3"></span>
+            <span class="shape diamond d_blue pos4"></span>
+            <span class="shape circle c_orange pos5"></span>
+            <span class="shape circle c_green pos6"></span>
+            <span class="shape triangle pos7"></span>
+
+            <div class="hero_text">
+              <h1><%= user.hero.title %></h1>
+              <p><%= user.hero.text %></p>
+              <a href="#" class="btn_hire"><%= user.hero.button %> <svg class="icon"><use href="/images/icons.svg#arrow-right"></use></svg></a>
+            </div>
+            <img class="hero_img" src="<%= user.heroPhoto %>" alt="<%= user.name %>" />
+          </section>
+
+          <section class="services">
+            <h2><%= user.services.title %></h2>
+            <p class="services_text"><%= user.services.text %></p>
+
+            <div class="cards">
+              <% user.services.items.forEach(function(c){ %>
+                <div class="card_item">
+                  <svg class="icon service_icon"><use href="/images/icons.svg#<%= c.icon %>"></use></svg>
+                  <h5><%= c.title %></h5>
+                  <p><%= c.text %></p>
+                </div>
+              <% }) %>
+
+              <div class="card_item card_ad">
+                <h5><%= user.services.ad.title %></h5>
+                <p><%= user.services.ad.text %></p>
+                <a href="#"><%= user.services.ad.link %></a>
+              </div>
+            </div>
+          </section>
+
+        </main>
+
+        <!-- ПРАВАЯ КОЛОНКА -->
+        <nav class="right_frame">
+          <button class="theme_btn"><svg class="icon"><use href="/images/icons.svg#theme"></use></svg></button>
+          <% user.nav.forEach(function(n, idx){ %>
+            <a href="<%= n.url %>" class="nav_btn <%= idx === 0 ? 'active' : '' %>" title="<%= n.title %>">
+              <svg class="icon"><use href="/images/icons.svg#<%= n.icon %>"></use></svg>
+            </a>
+          <% }) %>
+        </nav>
+
+      </div>
+    </div>
+  </body>
+</html>

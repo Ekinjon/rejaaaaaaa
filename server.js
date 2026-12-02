@@ -66,9 +66,9 @@ app.set("view engine", "ejs");
 //     res.json({test:"success"});
 // })
 
-// app.get("/", function (req, res) {
-//     res.render("harid");
-// });
+app.get("/", function (req, res) {
+    res.render("harid");
+});
 
 app.get('/author', (req, res) => {
     res.render('author', {user: user});
