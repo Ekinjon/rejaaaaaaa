@@ -61,10 +61,10 @@ app.set("view engine", "ejs");
 // - res (Response) — ответ сервера пользователю.
 // - res.send() — отправляет ответ пользователю.
 
-// app.post("/create-item", (req, res) => {
-//     console.log(req.body);
-//     res.json({test:"success"});
-// })
+app.post("/create-item", (req, res) => {
+    console.log(req.body);
+    res.json({test:"success"});
+})
 
 app.get("/", function (req, res) {
     res.render("harid");
