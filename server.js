@@ -63,22 +63,22 @@ app.set("view engine", "ejs");
 
 app.post("/create-item", (req, res) => {
     console.log(req.body);
-    res.json({test:"success"});
+    // res.json({test:"success"});
 })
 
 app.get("/", function (req, res) {
-    res.render("harid");
+    res.render("reja");
 });
 
-app.get('/author', (req, res) => {
-    res.render('author', {user: user});
-})
+// app.get('/author', (req, res) => {
+//     res.render('author', {user: user});
+// })
 
 
 const server = http.createServer(app);
 let PORT = 3000
 server.listen(PORT, function () {
-    console.log(`The server is runnig successfuly on port: ${PORT}`)
+    console.log(`The server is runnig successfuly on port: ${PORT}, http://localhost:${PORT}`)
 });
 
 // http.createServer(app)	Express ilovasi asosida HTTP server yaratadi.
