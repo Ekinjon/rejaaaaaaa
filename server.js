@@ -1,8 +1,8 @@
 const http = require("http");
-const app = require("./app");
 const mongodb = require("mongodb");
+
 let db;
-const connectionString = "mongodb+srv://kakharoverkinjon_db_user:3497085Ek@cluster0.pdd862t.mongodb.net/"
+const connectionString = "mongodb+srv://kakharoverkinjon_db_user:3497085Ek@cluster0.pdd862t.mongodb.net/reja"
 mongodb.connect(connectionString, 
     {
     useNewUrlParser: true,

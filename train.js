@@ -37,14 +37,31 @@
 
 
 
-function countLetter(word, letter) {
-    let count = 0 
-    for(const item of letter){
-        if (item === word){ 
-            count++
-        }
+// function countLetter(word, letter) {
+//     let count = 0 
+//     for(const item of letter){
+//         if (item === word){ 
+//             count++
+//         }
+//     }
+// return count
+// }
+
+// console.log(countLetter("e","engineer"));
+
+
+function countDigits(str) {
+  let count = 0;
+
+  for (let i = 0; i < str.length; i++) {
+    if (str[i] >= "0" && str[i] <= "9") {
+      count++;
     }
-return count
+  }
+
+  return count;
 }
 
-console.log(countLetter("e","engineer"));
+console.log(countDigits("ad2a54y79wet0sfgb9")); 
+console.log(countDigits("hello")); 
+console.log(countDigits("MIT-A11")); 

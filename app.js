@@ -1,6 +1,7 @@
 console.log("Starting Web Server");
 const express = require("express");
 const app = express();
+const db = require("./server").db();
 
 // const fs = require("fs");
 
@@ -62,12 +63,31 @@ app.set("view engine", "ejs");
 // - res.send() — отправляет ответ пользователю.
 
 app.post("/create-item", (req, res) => {
-    console.log(req.body);
-    // res.json({test:"success"});
-})
+    console.log("User intered /");
+    
+    const newReja = req.body.reja;
+    db.collection("plans").insertOne({ reja: newReja} , (err, data) => {
+        if(err) {
+            console.log("smth went wrong");
+        }else {
+            res.end("successfully added");
+        }
+    });
+});
 
 app.get("/", function (req, res) {
-    res.render("reja");
+    console.log("User intered /");
+    db.collection("plans")
+    .find()
+    .toArray((err,data) => {
+        if(err) {
+            console.log(err);
+            res.end("smth went wrong");
+        } else {
+              res.render("reja", {items: data});
+        }
+    });
+   
 });
 
 /***************************/
