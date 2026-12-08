@@ -33,7 +33,7 @@
 // console.log("3");
 
 
-
+// 22 korib chiqdimu hali qilmadim
 
 
 
