@@ -83,7 +83,7 @@
 //         return `${hours}:${minutes}`;
 //     }
 
- 
+
 //     normalize(product) {
 //         const name = String(product).toLowerCase();
 //         return name === "lagmon" ? "lag'mon" : name;
@@ -141,26 +141,40 @@
 
 
 
-function checkContent(first, second) {
-  if (first.length !== second.length) {
-    return false;
-  }
+// function checkContent(first, second) {
+//   if (first.length !== second.length) {
+//     return false;
+//   }
 
-  let rest = second;
+//   let rest = second;
 
-  for (let i = 0; i < first.length; i++) {
-    const letter = first[i];
+//   for (let i = 0; i < first.length; i++) {
+//     const letter = first[i];
 
-    if (!rest.includes(letter)) {
-      return false;
+//     if (!rest.includes(letter)) {
+//       return false;
+//     }
+//     rest = rest.replace(letter, "");
+//   }
+//   return true;
+// }
+
+// // Проверка
+// console.log(checkContent("mitgroup", "gmtiprou")); 
+// console.log(checkContent("hello", "world"));       
+// console.log(checkContent("aab", "abb"));          
+// console.log(checkContent("listen", "silent"));  
+
+function findDoublers(str) {
+  for (let i = 0; i < str.length; i++) {
+    for (let j = i + 1; j < str.length; j++) {
+      if (str[i] === str[j]) {
+        return true;
+      }
     }
-    rest = rest.replace(letter, "");
   }
-  return true;
+  return false;
 }
 
-// Проверка
-console.log(checkContent("mitgroup", "gmtiprou")); 
-console.log(checkContent("hello", "world"));       
-console.log(checkContent("aab", "abb"));          
-console.log(checkContent("listen", "silent"));  
+console.log(findDoublers("Rayan"));
+console.log(findDoublers("Sharif")); 
