@@ -165,16 +165,34 @@
 // console.log(checkContent("aab", "abb"));          
 // console.log(checkContent("listen", "silent"));  
 
-function findDoublers(str) {
+// function findDoublers(str) {
+//   for (let i = 0; i < str.length; i++) {
+//     for (let j = i + 1; j < str.length; j++) {
+//       if (str[i] === str[j]) {
+//         return true;
+//       }
+//     }
+//   }
+//   return false;
+// }
+
+// console.log(findDoublers("Rayan"));
+// console.log(findDoublers("Sharif")); 
+
+
+
+function countVowels(str) {
+  let count = 0;
+
   for (let i = 0; i < str.length; i++) {
-    for (let j = i + 1; j < str.length; j++) {
-      if (str[i] === str[j]) {
-        return true;
-      }
+    if ("aeiou".includes(str[i].toLowerCase())) { // katta harifniyam uqish uchin
+      count++;
     }
   }
-  return false;
+
+  return count;
 }
 
-console.log(findDoublers("Rayan"));
-console.log(findDoublers("Sharif")); 
+console.log(countVowels("Rolls and More"));
+console.log(countVowels("SanSibastIAN"));
+console.log(countVowels("HelloMoto"));
